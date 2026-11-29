@@ -53,6 +53,24 @@
       "sha256": "34b9a28f7f69ac9afb1fb8603f315fdcca73340ec247e15d5c83a76f59f77287",
       "size": 33635,
       "icon": "icons/quickpanel.png"
+    },
+    {
+      "package": "com.perovx.touchblocker",
+      "category": "Tools",
+      "featured": false,
+      "screenshots": [],
+      "tags": [],
+      "description": "Block accidental touches on your screen",
+      "developer": "PEROVX",
+      "rating": "",
+      "changelog": "",
+      "name": "TouchBlocker",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "apk": "apk/com.perovx.touchblocker-1.0/touchblocker-1.0.apk",
+      "sha256": "76c950bf15ce384f51d6c5aa4586af51c01ad853adbc3d9b4bc5a29772f920d1",
+      "size": 25380,
+      "icon": "icons/touchblocker.png"
     }
   ]
 }
