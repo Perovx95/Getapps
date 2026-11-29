@@ -13,7 +13,7 @@
       "name": "Perovx Gallery",
       "versionCode": 1,
       "versionName": "1.0.0",
-      "apk": "https://github.com/Perovx95/Getapps/releases/download/com.perovx.gallery-1.0.0/PerovxGallery.apk",
+      "apk": "apk/com.perovx.gallery-1.0.0/PerovxGallery.apk",
       "sha256": "a5620be47fd8db1dc93676ba270aab60fc37de4cebc749952549d5b7151b9c74",
       "size": 86598,
       "icon": "icons/gallery.png"
@@ -31,10 +31,28 @@
       "name": "Aura",
       "versionCode": 3,
       "versionName": "3.0.0-debug",
-      "apk": "https://github.com/Perovx95/Getapps/releases/download/com.aura.assistant.debug-3.0.0-debug/debug-3.0.0-debug.apk",
+      "apk": "apk/com.aura.assistant.debug-3.0.0-debug/debug-3.0.0-debug.apk",
       "sha256": "009ae1d8d5f8c4fbcc504461a60bbcfa1788e08f6f263b9879c3300348b202e6",
       "size": 15763653,
       "icon": "icons/debug.png"
+    },
+    {
+      "package": "com.perovx.quickpanel",
+      "category": "Tools",
+      "featured": false,
+      "screenshots": [],
+      "tags": [],
+      "description": "Quick access panel for Wi-Fi, Bluetooth and system toggles",
+      "developer": "PEROVX",
+      "rating": "",
+      "changelog": "",
+      "name": "QuickPanel",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "apk": "apk/com.perovx.quickpanel-1.0/quickpanel-1.0.apk",
+      "sha256": "34b9a28f7f69ac9afb1fb8603f315fdcca73340ec247e15d5c83a76f59f77287",
+      "size": 33635,
+      "icon": "icons/quickpanel.png"
     }
   ]
 }
